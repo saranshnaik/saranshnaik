@@ -4,6 +4,8 @@
 
 B.Tech student at IIIT Vadodara · space and neural technology enthusiast
 
+[![Portfolio](https://img.shields.io/badge/View_my_portfolio-saranshnaik.github.io-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://saranshnaik.github.io/portfolio/)
+
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/saranshh0_0) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/saranshnaik14) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saransh.naik14@gmail.com)
 
 </div>

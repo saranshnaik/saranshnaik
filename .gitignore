@@ -1,0 +1,8 @@
+# Allowlist: ignore everything, then re-include only what is in the repo.
+/*
+!/.gitignore
+!/README.md
+
+# Misc junk inside allowed folders
+.DS_Store
+Thumbs.db
